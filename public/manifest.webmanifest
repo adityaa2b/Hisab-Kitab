@@ -1,0 +1,9 @@
+{
+  "name": "HisabKitab — Ledger & Expense Tracker",
+  "short_name": "HisabKitab",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "description": "Offline-first General Ledger, Lending Tracker, and Office Expense Manager"
+}
